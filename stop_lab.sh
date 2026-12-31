@@ -1,4 +1,5 @@
 #!/bin/bash
+$#
 container=$1
 
 if docker stop "$container" > /dev/null; then
